@@ -1,0 +1,4 @@
+FROM ubuntu:latest
+ENV API_SECRET_TOKEN="demo-placeholder-do-not-use-in-prod"
+RUN chmod 777 /tmp
+CMD ["/bin/sh"]

@@ -1,0 +1,22 @@
+# Never upload secrets, keys, or environment variables
+.env
+.env.*
+*.pem
+*.key
+*.crt
+id_rsa*
+secrets/
+
+# Never upload local machine telemetry logs
+*.log
+*.jsonl
+logs/
+quarantine/
+
+# Python & OS cache
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+.vscode/

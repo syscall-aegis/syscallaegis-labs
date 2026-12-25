@@ -1,0 +1,5 @@
+- rule: SyscallAegis Unauthorized Shadow Read in Container
+  desc: Detect non-auth process reading /etc/shadow inside container
+  condition: open_read and container and fd.name in (/etc/shadow, /etc/gshadow)
+  output: "[SYSCALL.AEGIS ALERT] Shadow read (user=%user.name cmd=%proc.cmdline container=%container.name)"
+  priority: CRITICAL
